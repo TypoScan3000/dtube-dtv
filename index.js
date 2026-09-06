@@ -76,7 +76,7 @@ app.get('/verify/:block/:tx_num', function (req, res) {
         sql.query(query, function(err, qRes, fields) {
             if (err) throw err;
             if (qRes.length < 1) {
-                res.send('Couldnt find matching stream key')
+                res.send("Couldn't find matching stream key")
                 return
             }
             console.log('Verified stream key of '+op[1].required_posting_auths[0])
